@@ -1,5 +1,5 @@
 /**
- * @hris/ui — lightweight, dependency-free (beyond React) presentation components.
+ * @ryandingle/ui — lightweight, dependency-free (beyond React) presentation components.
  *
  * Styling uses CSS Modules; visual tokens (colors, spacing, radii) are supplied by
  * the host application as CSS custom properties so the package can be re-themed

@@ -1,5 +1,5 @@
 {
-  "name": "@hris/ui",
+  "name": "@ryandingle/ui",
   "version": "0.1.0",
   "description": "Shared React UI primitives and design tokens for the HRIS web console.",
   "license": "UNLICENSED",
