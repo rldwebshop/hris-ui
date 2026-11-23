@@ -1,25 +1,25 @@
-# @ryandingle/ui
+# @rldwebshop/ui
 
 Shared **React UI primitives and design tokens** for the HRIS web console
 (`Button`, `Card`, `Table`, `Modal`, `Tabs`, `Toast`, `Badge`, `Pagination`,
 `Skeleton`, `Field`, plus the `cx` helper and design-token CSS).
 
 This is a standalone repository; it is published to **GitHub Packages** as
-`@ryandingle/ui`.
+`@rldwebshop/ui`.
 
 ## Consume
 
 ```bash
 export NODE_AUTH_TOKEN=$(gh auth token)   # requires read:packages
-npm install @ryandingle/ui
+npm install @rldwebshop/ui
 ```
 
 ```ts
-import { Button, Card, cx } from '@ryandingle/ui';
+import { Button, Card, cx } from '@rldwebshop/ui';
 ```
 
 The package ships **TypeScript sources** (`files: ["src"]`), so the consumer must
-compile it. The Next.js app does this with `transpilePackages: ['@ryandingle/ui']`.
+compile it. The Next.js app does this with `transpilePackages: ['@rldwebshop/ui']`.
 
 ## Peer requirements
 

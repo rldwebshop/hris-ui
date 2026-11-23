@@ -1,4 +1,4 @@
-name: Publish @ryandingle/ui
+name: Publish @rldwebshop/ui
 
 # Publishes this package to GitHub Packages so hris-web can depend on a
 # versioned release instead of a workspace path.
@@ -32,7 +32,7 @@ jobs:
         with:
           node-version-file: .nvmrc
           registry-url: https://npm.pkg.github.com
-          scope: '@ryandingle'
+          scope: '@rldwebshop'
           cache: npm
 
       - name: Install (deterministic)
